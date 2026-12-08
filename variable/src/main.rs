@@ -5,5 +5,5 @@ fn main() {
     let mut y = 10;
     println!("y = {y}");
     y += 1;
-    println!("{y} is the new value of y");
+println!("{y} is t  he new value of y");
 }
